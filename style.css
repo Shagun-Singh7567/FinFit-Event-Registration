@@ -1,0 +1,152 @@
+body
+{
+    background-color: black;
+    margin :0%;
+}
+.main
+{
+    background-image: linear-gradient(to right, #32751b,);
+    color:  #19d419;
+    font-family: "Verdana", sans-serif;
+    display: grid;
+    gap: 12px;
+
+}
+
+.logo
+{
+    display: flex;
+    
+}
+
+.logo1
+{
+    align-self: flex-start;
+    margin-left: 2px;
+}
+
+.logo2
+{
+    align-self: flex-end;
+    margin-left: 70%;
+    margin-right: 2px;
+}
+
+img
+{
+    width: 200px;
+    height: auto;
+
+}
+
+h1{
+    font-size: 40px;
+    width: 70%; 
+    margin-left: auto;
+    margin-right: auto;
+
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+.heading
+{
+    padding : 2%;
+    margin-top: 2%;
+    width: 50%; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#event-details
+{
+    display: grid;
+    gap:30px;
+}
+
+.event-details
+{
+    padding: 2%;
+    font-size: medium;
+    width: 50%; 
+    margin-left: auto;
+    margin-right: auto;
+    background-image: linear-gradient(to right, black, #1c701c);
+    color: white;
+    border: 2px solid;
+    border-radius: 5px;
+    border-color: #19d419;
+    border-spacing: 2px;
+    box-shadow: 0 0 16px rgba(28, 112, 28, 0.5);
+
+    display: grid;
+    gap: 10px;
+    
+
+}
+
+.event-details:hover
+{
+    padding: 2%;
+    font-size: medium;
+    width: 50%; 
+    margin-left: auto;
+    margin-right: auto;
+    background-color: black;
+    color: white;
+    border: 2px solid;
+    border-radius: 5px;
+    border-color: #19d419;
+    border-spacing: 2px;
+    box-shadow: 0 0 16px rgba(28, 112, 28, 0.5);
+
+    transform: scale(1.05);
+    transition: 0.5s;
+    display: grid;
+    gap: 10px;
+}
+
+.event-detail
+{
+    color:  #1c701c;
+ 
+}
+
+.regbutton
+{
+    padding: 1%;
+    display: block; 
+    margin: 0 auto;
+    color: white;
+    background-color: black;
+    font-size: medium;
+    border: 2px solid;
+    border-color: #1c701c;
+    border-spacing: 2px;
+
+    box-shadow: 0 0 16px rgba(28, 112, 28, 0.5);
+    margin-bottom: 2%;
+}
+
+.regbutton:hover
+{
+    padding: 1%;
+    display: block; 
+    margin: 0 auto;
+    color: white;
+    background-color: black;
+    font-size: medium;
+    border: 5px solid;
+    border-color: #1c701c;
+    border-spacing: 2px;
+
+    margin-bottom: 2%;
+    transform: scale(1.1);
+    transition: 0.5s;
+
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
